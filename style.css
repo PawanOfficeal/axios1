@@ -1,0 +1,27 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(99, 138, 125);
+}
+.button{
+    background-color: rgb(9, 9, 58);
+    margin-left: 10%;
+    margin-top: 5%;
+    width: 100px;
+    height: 40px;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+}
+.bigDiv{
+   background-color: burlywood;
+   color:red;
+   width: 90%;
+   margin-left: 5%;
+}
+#btn5{
+    background-color: red;
+}
